@@ -1,7 +1,7 @@
 import axios from "axios";
 
 //const API_URL = "http://localhost:5000/api/students";
-const API_URL = "/api/students"; 
+const API_URL = "https://studentcrud-backend-ravhxm8l6-thadurimokshitha27-7440.vercel.app/";
 
 // Get All Students
 export const getStudents = async () => {
